@@ -3,7 +3,8 @@ import axios from 'axios';
 
 export const InventarioContext = createContext();
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001/api/v1/inventario/movimiento';
+const API_URL =
+  "https://control-inventario-metalmecanico.onrender.com/api/v1/inventario/movimiento";
 
 const initialState = {
   movimientos: [],
